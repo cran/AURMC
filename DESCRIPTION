@@ -1,0 +1,34 @@
+Package: AURMC
+Title: Area Under the Repeated Measures Curve
+Version: 0.5.0
+Authors@R: 
+    person(given = "Zachary",
+           family = "McCaw",
+           role = c("aut", "cre"),
+           email = "zmccaw@alumni.harvard.edu",
+           comment = c(ORCID = "0000-0002-2006-9828"))
+Description: Estimates and compares areas under curves formed by repeatedly
+    measured outcomes observed subject to censoring and a terminal event.
+    Implements Kaplan-Meier adjustment for censoring, influence-function
+    standard errors, Wald inference, and multiplier perturbation inference,
+    with utilities for interpolation, simulation, tabulation, and plotting.
+    For additional details, see: McCaw ZR, Armbruster S, Tian L, Claggett BL,
+    Fitzmaurice G, Foà A, Pfeffer MA, Wei LJ (2026)
+    <doi:10.1016/j.jchf.2026.103013>.
+License: GPL-3
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Suggests: knitr, markdown, rmarkdown, testthat (>= 3.0.0), withr
+Config/testthat/edition: 3
+LinkingTo: RcppArmadillo, Rcpp
+Imports: cowplot, dplyr, ggplot2, methods, Rcpp, tibble
+VignetteBuilder: knitr
+URL: https://github.com/zrmacc/AURMC
+BugReports: https://github.com/zrmacc/AURMC/issues
+NeedsCompilation: yes
+Packaged: 2026-10-16 17:07:16 UTC; zmccaw
+Author: Zachary McCaw [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-2006-9828>)
+Maintainer: Zachary McCaw <zmccaw@alumni.harvard.edu>
+Repository: CRAN
+Date/Publication: 2026-10-28 11:40:28 UTC
