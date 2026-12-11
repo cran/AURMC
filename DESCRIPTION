@@ -1,6 +1,6 @@
 Package: AURMC
 Title: Area Under the Repeated Measures Curve
-Version: 0.5.0
+Version: 0.6.0
 Authors@R: 
     person(given = "Zachary",
            family = "McCaw",
@@ -26,9 +26,9 @@ VignetteBuilder: knitr
 URL: https://github.com/zrmacc/AURMC
 BugReports: https://github.com/zrmacc/AURMC/issues
 NeedsCompilation: yes
-Packaged: 2026-10-16 17:07:16 UTC; zmccaw
+Packaged: 2026-12-11 05:03:22 UTC; zmccaw
 Author: Zachary McCaw [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-2006-9828>)
 Maintainer: Zachary McCaw <zmccaw@alumni.harvard.edu>
 Repository: CRAN
-Date/Publication: 2026-10-28 11:40:28 UTC
+Date/Publication: 2026-12-11 05:30:02 UTC
